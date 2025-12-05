@@ -1,4 +1,4 @@
-# agent_x402_monetization_protocol_manifest_initials
+# AgentX402MonetizationManifest
 
 >  UNDER IMPLEMENTATION
 
